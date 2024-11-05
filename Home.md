@@ -1,4 +1,4 @@
-Additional Functionalities 🎯
+# Additional Functionalities 
 1. Wishlist Management
 Endpoint: POST /api/wishlist
 Description: Users can add items to their wishlist using this endpoint. The application checks for duplicates before adding the item, ensuring a user can save an item only once.
